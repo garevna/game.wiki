@@ -2,7 +2,7 @@
 
 Это элементы массива **`personages`**
 
-| [:rewind:]() |  | |
+| [:rewind:](https://github.com/garevna/game) |  | |
 |-|-|-|
 | **1** ![](https://github.com/garevna/game/blob/master/personages/01.gif?raw=true)| **2** ![](https://github.com/garevna/game/blob/master/personages/05.gif?raw=true)| **3** ![](https://github.com/garevna/game/blob/master/personages/31.gif?raw=true) |
 | **4** ![](https://github.com/garevna/game/blob/master/personages/32.gif?raw=true) | **5** ![](https://github.com/garevna/game/blob/master/personages/33.gif?raw=true)| **6** ![](https://github.com/garevna/game/blob/master/personages/21.gif?raw=true) |
