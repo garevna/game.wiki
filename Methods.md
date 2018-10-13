@@ -4,7 +4,7 @@
 ```javascript
 guy.setImage ( personages [3] )
 ```
-В вашем распоряжении куча персонажей [:arrow_right_hook:](https://github.com/garevna/game/wiki)
+В вашем распоряжении куча персонажей [:arrow_right_hook:](personages)
 
 Это элементы массива **`personages`**
 
