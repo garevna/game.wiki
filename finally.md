@@ -34,13 +34,20 @@ badBoy.getRelativePosition ()
 ![](http://icecream.me/uploads/829a52149db9ed862719c878155bc7d3.png)
 
 ###### Если возникнет желание поменять фоновую картинку:
-:coffee:
+:coffee: :one:
 ```javascript
 document.body.style.backgroundImage = "url(https://st2.depositphotos.com/1654249/11783/i/950/depositphotos_117834230-stock-photo-perspective-grid-over-white-background.jpg)"
 ```
 ![](http://icecream.me/uploads/a3746f399ebc7881acc047d95a048a81.png)
-:coffee:
+
+:coffee: :two:
 ```javascript
 document.body.style.backgroundImage = "url(http://www.home-style-choices.com/image-files/wood-flooring-bs-585x300.jpg)"
 ```
 ![](http://icecream.me/uploads/a46ca262e14bd7fb41432f6948a97c0d.png)
+
+:coffee: :three:
+```javascript
+document.body.style.backgroundImage = "url(http://www.precisecarpetcleaning.com/wp-content/uploads/2015/05/ceramic-tile-cleaning.jpg)"
+```
+![](http://icecream.me/uploads/0452c8e74de78da28ded36b35bac7417.png)
