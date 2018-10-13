@@ -4,7 +4,7 @@
 ```javascript
 guy.setImage ( personages [3] )
 ```
-В вашем распоряжении куча персонажей [:arrow_right_hook:](personages)
+В вашем распоряжении куча персонажей [:fast_forward:](personages)
 
 Это элементы массива **`personages`**
 
