@@ -38,5 +38,8 @@ badBoy.getRelativePosition ()
 ```javascript
 document.body.style.backgroundImage = "url(https://st2.depositphotos.com/1654249/11783/i/950/depositphotos_117834230-stock-photo-perspective-grid-over-white-background.jpg)"
 ```
-
-![](http://icecream.me/uploads/a3746f399ebc7881acc047d95a048a81.png)
+:coffee:
+```javascript
+document.body.style.backgroundImage = "url(http://www.home-style-choices.com/image-files/wood-flooring-bs-585x300.jpg)"
+```
+![](http://icecream.me/uploads/a46ca262e14bd7fb41432f6948a97c0d.png)
