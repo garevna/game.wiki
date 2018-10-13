@@ -1,4 +1,4 @@
-#### :two_men_holding_hands: Методы персонажей
+### :two_men_holding_hands: Методы персонажей
 
 ##### :older_man: Поменять картинку
 ```javascript
