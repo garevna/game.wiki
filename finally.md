@@ -32,3 +32,11 @@ badBoy.getRelativePosition ()
 ###### Если кликнуть правой кнопкой мышки на предмете в комнате, то появится контекстное меню, с помощью которого можно немного сместить предмет вправо / влево / верх / вниз
 
 ![](http://icecream.me/uploads/829a52149db9ed862719c878155bc7d3.png)
+
+###### Если возникнет желание поменять фоновую картинку:
+:coffee:
+```javascript
+document.body.style.backgroundImage = "url(https://st2.depositphotos.com/1654249/11783/i/950/depositphotos_117834230-stock-photo-perspective-grid-over-white-background.jpg)"
+```
+
+![](http://icecream.me/uploads/a3746f399ebc7881acc047d95a048a81.png)
